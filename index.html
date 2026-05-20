@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prakash & Shalu Engagement</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      background: linear-gradient(to bottom, #fff1f2, #ffe4e6, #ffffff);
+      color: #333;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+      url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1800&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .glass {
+      backdrop-filter: blur(12px);
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .gallery img {
+      transition: 0.7s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <p style="letter-spacing:10px; text-transform:uppercase; margin-bottom:20px;">
+        Together Forever
+      </p>
+
+      <h1 style="font-size:90px; font-weight:bold; line-height:1.1;">
+        Prakash <span style="color:#f9a8d4;">&</span> Shalu
+      </h1>
+
+      <p style="font-size:32px; margin-top:20px; margin-bottom:40px;">
+        Engagement Ceremony • 8th July 2026
+      </p>
+
+      <div class="glass" style="padding:30px 50px; border-radius:30px; display:inline-block;">
+        <h3 style="font-size:34px;">Gayatri Place</h3>
+        <p style="font-size:20px; margin-top:10px;">
+          Zeromile, Muzaffarpur, Bihar
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section style="padding:100px 30px;">
+    <div style="max-width:1200px; margin:auto; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+
+      <div>
+        <img
+          src="Assets/1.jpg"
+          style="width:100%; height:600px; object-fit:cover; border-radius:40px; box-shadow:0 20px 50px rgba(0,0,0,0.15);"
+        />
+      </div>
+
+      <div>
+        <p style="color:#db2777; letter-spacing:5px; text-transform:uppercase; margin-bottom:20px; font-weight:600;">
+          Our Celebration
+        </p>
+
+        <h2 style="font-size:65px; line-height:1.1; margin-bottom:30px; font-weight:bold;">
+          A Beautiful <br> Beginning
+        </h2>
+
+        <p style="font-size:18px; line-height:2; color:#555; margin-bottom:40px;">
+          With immense joy and heartfelt happiness, we invite you to celebrate the engagement ceremony of Prakash and Shalu. Join us as we begin a new chapter filled with love, laughter, happiness, and togetherness.
+        </p>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+
+          <div style="background:white; padding:30px; border-radius:30px; box-shadow:0 10px 25px rgba(0,0,0,0.08);">
+            <h3 style="font-size:34px; margin-bottom:10px;">Date</h3>
+            <p>8 July 2026</p>
+          </div>
+
+          <div style="background:white; padding:30px; border-radius:30px; box-shadow:0 10px 25px rgba(0,0,0,0.08);">
+            <h3 style="font-size:34px; margin-bottom:10px;">Venue</h3>
+            <p>Gayatri Place</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- GALLERY -->
+  <section style="padding:100px 30px; background:white;">
+
+    <div style="text-align:center; margin-bottom:60px;">
+      <p style="letter-spacing:5px; text-transform:uppercase; color:#ec4899; margin-bottom:15px; font-weight:600;">
+        Captured Moments
+      </p>
+
+      <h2 style="font-size:60px; font-weight:bold;">Photo Gallery</h2>
+    </div>
+
+    <div class="gallery" style="max-width:1300px; margin:auto; display:grid; grid-template-columns:repeat(4,1fr); gap:25px;">
+
+      <div style="overflow:hidden; border-radius:30px;">
+        <img src="Assets/2.jpg"
+        style="width:100%; height:420px; object-fit:cover;" />
+      </div>
+
+      <div style="overflow:hidden; border-radius:30px;">
+        <img src="Assets/3.jpg"
+        style="width:100%; height:420px; object-fit:cover;" />
+      </div>
+
+      <div style="overflow:hidden; border-radius:30px;">
+        <img src="Assets/4.jpg"
+        style="width:100%; height:420px; object-fit:cover;" />
+      </div>
+
+      <div style="overflow:hidden; border-radius:30px;">
+        <img src="Assets/5.jpg"
+        style="width:100%; height:420px; object-fit:cover;" />
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- SAVE THE DATE -->
+  <section style="padding:100px 30px; background:linear-gradient(to right,#ec4899,#f43f5e); color:white; text-align:center;">
+
+    <p style="letter-spacing:5px; text-transform:uppercase; margin-bottom:20px;">
+      Save The Date
+    </p>
+
+    <h2 style="font-size:65px; font-weight:bold; margin-bottom:50px;">
+      We Can’t Wait To Celebrate With You
+    </h2>
+
+    <div class="glass" style="max-width:700px; margin:auto; padding:50px; border-radius:40px;">
+      <h3 style="font-size:42px; margin-bottom:20px;">Gayatri Place</h3>
+      <p style="font-size:24px; margin-bottom:10px;">Zeromile, Muzaffarpur, Bihar</p>
+      <p style="font-size:20px;">Wednesday • 8 July 2026</p>
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer style="background:black; color:#ccc; text-align:center; padding:40px 20px;">
+    <h3 style="font-size:42px; color:white; margin-bottom:10px;">
+      Prakash & Shalu
+    </h3>
+
+    <p>Engagement Ceremony • 2026</p>
+  </footer>
+
+</body>
+</html>
